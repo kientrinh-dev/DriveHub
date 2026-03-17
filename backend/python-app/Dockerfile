@@ -1,5 +1,5 @@
 # Sử dụng Python base image
-FROM python:3.9-slim
+FROM python:3.14.3-slim
 
 # Cài đặt các công cụ cần thiết và thư viện ZBar
 RUN apt-get update && apt-get install -y \
